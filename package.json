@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "AI-powered Chrome extension that summarizes any webpage instantly",
   "scripts": {
-    "build": "webpack --mode production",
-    "dev": "webpack --mode development --watch"
+    "build": "node init && webpack --mode production",
+    "dev": "node init && webpack --mode development --watch"
   },
   "devDependencies": {
     "webpack": "^5.91.0",
